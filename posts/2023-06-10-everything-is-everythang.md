@@ -10,7 +10,7 @@ aspectRatio: "1.78"
 vimeoVideoId: 1163381303
 category: long-form
 ---
-# Watts "Everything is Everythang"
+# "Everything is Everythang"
 
 
 Dir. Marc Bertel\
