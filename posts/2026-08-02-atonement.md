@@ -15,6 +15,12 @@ Dir. Reed Van Dyk
 DOP. Jon Peter
 Starring. Boyd Holbrook, Kenneth Branagh, Hiam Abbass
 
+2027 Independent Spirit Awards
+Best First Feature Nomination
+Best Supporting Performance Nomination
+Best Editing Nomination
+Best First Screenplay Nomination
+
 Kino Lorber, fall 2026 release (North America)
 ARP Selection, winter 2026/27 release (France)
 
