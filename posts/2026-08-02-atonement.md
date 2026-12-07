@@ -15,7 +15,7 @@ Dir. Reed Van Dyk
 DOP. Jon Peter
 Starring. Boyd Holbrook, Kenneth Branagh, Hiam Abbass
 
-2027 Independent Spirit Awards
+2027 Independent Spirit Awards:
 Best First Feature Nomination
 Best Supporting Performance Nomination
 Best Editing Nomination
